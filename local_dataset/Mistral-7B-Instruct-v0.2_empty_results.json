@@ -1,0 +1,6758 @@
+{
+  "summary": {
+    "total_samples": 450,
+    "accuracy_with_question": 0.26666666666666666
+  },
+  "details": [
+    {
+      "question": "At first the company refused to purchase the equipment, but this decision was ______ revised.",
+      "choices": [
+        "subsequently",
+        "successively",
+        "predominantly",
+        "preliminarily"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Drive straight ahead, and then you will see a ___________ to the Shanghai-Nanjing Expressway.",
+      "choices": [
+        "sign",
+        "mark",
+        "signal",
+        "board"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "If not ________ with the respect he feels due to him, Jack gets very ill-tempered and grumbles all the time.",
+      "choices": [
+        "being treated",
+        "treated",
+        "be treated",
+        "having been treated"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I arrived at the airport so late that I _______ missed the plane.",
+      "choices": [
+        "only",
+        "quite",
+        "narrowly",
+        "seldom"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The committee has anticipated the problems that ________ in the road construction project.",
+      "choices": [
+        "arise",
+        "will arise",
+        "arose",
+        "have arisen"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Although I spoke to her about the matter several times, she took little ______ of what I said.",
+      "choices": [
+        "remark",
+        "warning",
+        "notice",
+        "attention"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. he",
+        "correct": true
+      }
+    },
+    {
+      "question": "She’s always been kind to me – I can’t just turn ________ on her now that she needs my help.",
+      "choices": [
+        "my back",
+        "my head",
+        "my eye",
+        "my shoulder"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "“What courses are you going to do next semester?” “I don’t know. But it’s about time _______ on something.”",
+      "choices": [
+        "I’d decide",
+        "I decided",
+        "I decide",
+        "I’m deciding"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following reflexive pronouns is used as an object?",
+      "choices": [
+        "I spoke to the president himself.",
+        "You must pull yourself together.",
+        "Linda herself will play the violin.",
+        "Frank is not quite himself today."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In the sentence “It’s no use waiting for her”, the italicized phrase is",
+      "choices": [
+        "the object.",
+        "an adverbial.",
+        "a complement.",
+        "the subject."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "No food or drink is allowed on the premises. The underlined part means",
+      "choices": [
+        "proposition.",
+        "advertisement.",
+        "building.",
+        "street."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There has been an increasing number of ______ in primary schools in the past few years.",
+      "choices": [
+        "man teacher",
+        "men teacher",
+        "man teachers",
+        "men teachers"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized parts serves as an appositive?",
+      "choices": [
+        "He is not the man to draw back.",
+        "Larry has a large family to support.",
+        "Tony hit back the urge to tell a lie.",
+        "There is really nothing to fear."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "If you explained the situation to your lawyer, he _______ able to advise you much better than I can.",
+      "choices": [
+        "will be",
+        "would be",
+        "was",
+        "were"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following prepositional phrases can function as an adverbial?",
+      "choices": [
+        "Are you sure of Simon’s disappearance?",
+        "The man with a beard is talking to the manager.",
+        "Every precaution was taken against the failure of the plan.",
+        "Despite the rain, everyone enjoyed the trip."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The person he interviewed was __________ his former schoolmate.",
+      "choices": [
+        "no other than",
+        "no more than",
+        "none other than",
+        "none the less"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "All the President’s Men ________ one of the important books for historians who study the Watergate Scandal.",
+      "choices": [
+        "remain",
+        "remains",
+        "remained",
+        "is remaining"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "As a developing country, we must keep ______ with the rapid development of the world economy.",
+      "choices": [
+        "move",
+        "step",
+        "speed",
+        "pace"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "We stood still, gazing out over the limitless ________ of the desert.",
+      "choices": [
+        "space",
+        "expanse",
+        "stretch",
+        "land"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "My daughter has walked eight miles today. We never guessed that she could walk __________ far.",
+      "choices": [
+        "/",
+        "such",
+        "that",
+        "as"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mary hopes to be ________ from hospital next week.",
+      "choices": [
+        "dismissed",
+        "discharged",
+        "expelled",
+        "resigned"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I know he failed his last test, but really he’s ________ stupid.",
+      "choices": [
+        "something but",
+        "anything but",
+        "nothing but",
+        "not but"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Time __________, the celebration will be held as scheduled.",
+      "choices": [
+        "permit",
+        "permitting",
+        "permitted",
+        "permits"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is futile to discuss the matter further, because _________ going to agree upon anything today.",
+      "choices": [
+        "neither you nor I are",
+        "neither you nor me is",
+        "neither you nor I am",
+        "neither me nor you are"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The girl’s voice was so low that we could ________ hear her.",
+      "choices": [
+        "seldom",
+        "almost",
+        "only",
+        "barely"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I’d like to have a _____ word with his parents.",
+      "choices": [
+        "peaceful",
+        "quiet",
+        "silent",
+        "personal"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The crowd went ________ as soon as the singer stepped onto the stage.",
+      "choices": [
+        "wild",
+        "emotional",
+        "uncontrolled",
+        "unrestricted"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Come on, Jack, tell me the story. Don’t keep me in __________.",
+      "choices": [
+        "suspense",
+        "suspending",
+        "suspension",
+        "suspender"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Sus",
+        "correct": false
+      }
+    },
+    {
+      "question": "Does Alan like hamburgers? – Yes. So much __________ that he eats them almost every day.",
+      "choices": [
+        "for",
+        "as",
+        "to",
+        "so"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "If only I __________ play the guitar as well as you!",
+      "choices": [
+        "would",
+        "could",
+        "should",
+        "might"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Our association, which has consistently pressed for greater employment opportunities for the disabled, will publish _________ proposals in the near future.",
+      "choices": [
+        "their",
+        "our",
+        "his",
+        "its"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is absolutely essential that William ________ his study in spite of some learning difficulties.",
+      "choices": [
+        "will continue",
+        "continued",
+        "continue",
+        "continues"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Agriculture is the country’s chief source of wealth, wheat _________ by far the biggest cereal crop.",
+      "choices": [
+        "is",
+        "been",
+        "be",
+        "being"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences contains subjunctive mood?",
+      "choices": [
+        "Lucy insisted that her son get home before 5 o’clock.",
+        "She used to drive to work, but now she takes the city metro.",
+        "Walk straight ahead, and don’t turn till the second traffic lights.",
+        "Paul will cancel his flight if he cannot get his visa by Friday."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Traditionally, local midwives would ______ all the babies in the area.",
+      "choices": [
+        "deliver",
+        "produce",
+        "handle",
+        "help"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following determiners（限定词）can be placed before both singular count nouns and plural count nouns?",
+      "choices": [
+        "many a",
+        "few",
+        "such",
+        "the next"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The boys in the family are old enough for ______.",
+      "choices": [
+        "schools",
+        "school",
+        "the school",
+        "the schools"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "You needn’t worry ______ regards the cost of the operation.",
+      "choices": [
+        "with",
+        "which",
+        "as",
+        "about"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mary is _______ hardworking than her sister, but she failed in the exam.",
+      "choices": [
+        "no so",
+        "no more",
+        "not less",
+        "no less"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Failure to follow the club rules ______ him from the volleyball team.",
+      "choices": [
+        "disfavoured",
+        "dispelled",
+        "disqualified",
+        "dismissed"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The Clarks haven't decided yet which hotel ______.",
+      "choices": [
+        "to stay",
+        "is to stay",
+        "to stay at",
+        "is for staying"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "During the summer holiday season there are no ___________ rooms in this seaside hotel.",
+      "choices": [
+        "empty",
+        "blank",
+        "deserted",
+        "vacant"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Vac",
+        "correct": false
+      }
+    },
+    {
+      "question": "Since the early nineties, the trend in most businesses has been toward on-demand, always-available products and services that suit the customer’s ________ rather than the company’s.",
+      "choices": [
+        "benefit",
+        "availability",
+        "suitability",
+        "convenience"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "You ____ Mark anything. It was none of his business.",
+      "choices": [
+        "needn't have told",
+        "needn't tell",
+        "mustn't have told",
+        "mustn't tell"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Although he has become rich, he is still very _____ of his money.",
+      "choices": [
+        "economic",
+        "thrifty",
+        "frugal",
+        "careful"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "She did her work ______ her manager had instructed.",
+      "choices": [
+        "as",
+        "until",
+        "when",
+        "though"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "It is going to be fine tomorrow. __________",
+      "choices": [
+        "So is it.",
+        "So it is.",
+        "So it does.",
+        "So does it."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "During the reading lesson, the teacher asked students to read a few _______ from the novel.",
+      "choices": [
+        "pieces",
+        "essays",
+        "fragments",
+        "extracts"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Shares on the stock market have ___________ as a result of a worldwide economic downturn.",
+      "choices": [
+        "turned",
+        "changed",
+        "floated",
+        "fluctuated"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When Linda heard the good news she tried to sound casual, but her excitement was obvious. The underlined part means _____ .",
+      "choices": [
+        "uncaring",
+        "disinterested",
+        "without plan",
+        "without warning"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The tone of the article __________ the writer’s mood at the time.",
+      "choices": [
+        "reproduced",
+        "reflected",
+        "imagined",
+        "imitated"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "More often than not, it is difficult to ______ the exact meaning of a Chinese idiom in English.",
+      "choices": [
+        "exchange",
+        "transfer",
+        "convey",
+        "convert"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Chris ran ______ John at a sporting-goods trade show and the two quickly struck ______ an easy rapport.",
+      "choices": [
+        "into…up",
+        "on…into",
+        "across…on",
+        "against…into"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "It was strange that she would __________ such an absurd idea.",
+      "choices": [
+        "allow",
+        "stick",
+        "take",
+        "entertain"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. embrace",
+        "correct": false
+      }
+    },
+    {
+      "question": "I think you can take a(n) ___________ language course to improve your English.",
+      "choices": [
+        "intermediate",
+        "middle",
+        "medium",
+        "mid"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Everyone who has visited the city agrees that it is ________ with life.",
+      "choices": [
+        "vibrant",
+        "violent",
+        "energetic",
+        "full"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The less the surface of the ground yields to the weight of a fully-loaded truck, ________ to the truck.",
+      "choices": [
+        "the greater stress is",
+        "greater is the stress",
+        "the stress is greater",
+        "the greater the stress"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Pushes",
+        "correct": false
+      }
+    },
+    {
+      "question": "The square itself is five hundred yards wide, five times _________ the size of St. Peter’s in Rome.",
+      "choices": [
+        "/",
+        "that of",
+        "which is",
+        "of"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences is INCORRECT?",
+      "choices": [
+        "Poultry are very expensive in the city.",
+        "New machinery were introduced in the factory.",
+        "The police are investigating the murder case.",
+        "The militia were called out to rescue flood victims."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following adverbs can NOT be used to complete “__________ everybody came”?",
+      "choices": [
+        "Nearly",
+        "Quite",
+        "Practically",
+        "Almost"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Taking photographs is strictly ________ here, as it may damage the precious cave paintings.",
+      "choices": [
+        "forbidden",
+        "rejected",
+        "excluded",
+        "denied"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following sentences expresses “probability”?",
+      "choices": [
+        "You must leave immediately.",
+        "You must be feeling rather tired.",
+        "You must be here by eight o’clock.",
+        "You must complete the reading assignment on time."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "__________ I like economics, I like sociology much better.",
+      "choices": [
+        "As much as",
+        "So much",
+        "How much",
+        "Much as"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The couple told the decorator that they wanted their bedroom gaily painted. The underlined part means",
+      "choices": [
+        "cheerfully.",
+        "light-heartedly.",
+        "brightly.",
+        "lightly."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "During the summer vacation, kids are often seen hanging _______ in the streets.",
+      "choices": [
+        "about",
+        "on",
+        "over",
+        "out"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The following are all dynamic verbs EXCEPT",
+      "choices": [
+        "remain.",
+        "turn.",
+        "write.",
+        "knock."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": true
+      }
+    },
+    {
+      "question": "The popularity of the film shows that the reviewers’ fears were completely ______ .",
+      "choices": [
+        "unjustified",
+        "unjust",
+        "misguided",
+        "unaccepted"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The couple had no sooner got to the station __________ the coach left.",
+      "choices": [
+        "when",
+        "as",
+        "until",
+        "than"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mini-skirts first _______ in the 1960s.",
+      "choices": [
+        "caught out",
+        "caught in",
+        "caught on",
+        "caught up"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following prepositional phrases is an adverbial of concession?",
+      "choices": [
+        "They used the box for keeping treasures.",
+        "I stepped aside for her to get in first.",
+        "For all that he seems to dislike me, I still like him.",
+        "The parents bought a birthday cake for their son."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The car was in good working _____ when I bought it a few months ago.",
+      "choices": [
+        "order",
+        "form",
+        "state",
+        "circumstance"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "First, we need to find out what his scheme is, and then act _________.",
+      "choices": [
+        "sensitively",
+        "imaginatively",
+        "efficiently",
+        "accordingly"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It’s getting late. I’d rather you ________ now.",
+      "choices": [
+        "left",
+        "leave",
+        "are leaving",
+        "will leave"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The painting he bought at the street market the other day was a ________ forgery.",
+      "choices": [
+        "man-made",
+        "natural",
+        "crude",
+        "real"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Thousands of people turned out into the streets to ________ against the local authorities’ decision to build a highway across the field.",
+      "choices": [
+        "contradict",
+        "reform",
+        "counter",
+        "protest"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Protest",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences has an object complement?",
+      "choices": [
+        "The directors appointed John manager.",
+        "I gave Mary a Christmas present.",
+        "You have done Peter a favour.",
+        "She is teaching children English."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "After ______ seemed an endless wait, it was his turn to enter the personnel manager’s office.",
+      "choices": [
+        "that",
+        "it",
+        "what",
+        "there"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. the",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following reflexive pronouns（反身代词）is used as an appositive（同位语）?",
+      "choices": [
+        "He promised himself rapid progress.",
+        "The manager herself will interview Mary.",
+        "I have nothing to say for myself.",
+        "They quarreled themselves red in the face."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Land belongs to the city; there is __________ thing as private ownership of land.",
+      "choices": [
+        "no such a",
+        "not such",
+        "not such a",
+        "no such"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "As soon as he opened the door, a ______ of cold air swept through the house.",
+      "choices": [
+        "flow",
+        "movement",
+        "rush",
+        "blast"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The research team can handle ______ needs to be handled.",
+      "choices": [
+        "whenever",
+        "whichever",
+        "wherever",
+        "whatever"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The meeting was put off because we ________ a meeting without John.",
+      "choices": [
+        "objected having",
+        "were objected to having",
+        "objected to have",
+        "objected to having"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "House repairs, holidays, school fees and other ________ have reduced his bank balance to almost nothing.",
+      "choices": [
+        "amount",
+        "payment",
+        "expenses",
+        "figures"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "E.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The young employee has a(n) __________ quality – he is totally honest.",
+      "choices": [
+        "respectable",
+        "admirable",
+        "decent",
+        "approachable"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In my first year at the university I learnt the ________ of journalism.",
+      "choices": [
+        "basics",
+        "basic",
+        "elementary",
+        "elements"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "We consider __________ he should have left without telling anyone beforehand.",
+      "choices": [
+        "strange why",
+        "it strange what",
+        "it strange that",
+        "that strange"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "I was very interested in __________ she told me.",
+      "choices": [
+        "all that",
+        "all which",
+        "all what",
+        "that"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The first two stages in the development of civilized man were probably the invention of weapons and the discovery of fire, although nobody knows exactly when he acquired the use of the __________.",
+      "choices": [
+        "latter",
+        "latest",
+        "later",
+        "last"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "At first Jim was not quite clear what he was going to do after university, but now he seems _________ on becoming a computer programmer.",
+      "choices": [
+        "fit",
+        "set",
+        "disposed",
+        "decided"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. is",
+        "correct": false
+      }
+    },
+    {
+      "question": "These issues were discussed at length during the meeting. The underlined part means _______.",
+      "choices": [
+        "eventually",
+        "subsequently",
+        "lastly",
+        "fully"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She was standing outside in the snow, ________ with cold.",
+      "choices": [
+        "spinning",
+        "shivering",
+        "shaking",
+        "staggering"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The local authorities realized the need to make ______ for elderly people in their housing programmes.",
+      "choices": [
+        "preparation",
+        "requirement",
+        "specification",
+        "provision"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The city government is building more roads to ________ the increasing number of cars.",
+      "choices": [
+        "accommodate",
+        "receive",
+        "accept",
+        "hold"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His remarks were ________ annoy everybody at the meeting.",
+      "choices": [
+        "so as to",
+        "such as to",
+        "such to",
+        "as much as to"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Loudspeakers were fixed in the hall so that everyone __________ an opportunity to hear the speech.",
+      "choices": [
+        "ought to have",
+        "must have",
+        "may have",
+        "should have"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When you have finished with the book, don't forget to return it to Tim, ________ ?",
+      "choices": [
+        "do you",
+        "will you",
+        "don't you",
+        "won't you"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The moon, being much nearer to the Earth than the Sun, is the _________ cause of the tides.",
+      "choices": [
+        "principal",
+        "basic",
+        "initial",
+        "elementary"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Two of her brothers were _______ during the Second World War.",
+      "choices": [
+        "called on",
+        "called up",
+        "called for",
+        "called out"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Even as a girl, _____ to be her life, and theater audiences were to be her best teachers.",
+      "choices": [
+        "performing by Melissa were",
+        "it was known that Melissa’s performances were",
+        "knowing that Melissa’s performances were",
+        "Melissa knew that performing was"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "All the following sentences have an appositive EXCEPT",
+      "choices": [
+        "She bought herself a pair of new shoes.",
+        "Only one problem still remains – the food.",
+        "My friends all understand and support me.",
+        "She liked her current job, teaching English."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following contains an adverbial clause of cause?",
+      "choices": [
+        "I got a job as soon as I left university.",
+        "As there was no answer, I wrote again.",
+        "You must do the exercises as I show you.",
+        "Wealthy as he is, Mark is not a happy man."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "A new laptop costs about __________ of a second-hand one.",
+      "choices": [
+        "the price of three times",
+        "three times the price",
+        "as much as the three times price",
+        "three times more than the price"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The opening ceremony is a great occasion. It is essential __________ for that.",
+      "choices": [
+        "for us to be prepared",
+        "that we are prepared",
+        "of us to be prepared",
+        "our being prepared"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "is held",
+        "correct": false
+      }
+    },
+    {
+      "question": "The couple has donated a not __________ amount of money to the foundation.",
+      "choices": [
+        "inconsiderable",
+        "inconsiderate",
+        "inaccurate",
+        "incomparable"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "We have been hearing ___________ accounts of your work.",
+      "choices": [
+        "favoured",
+        "favourable",
+        "favourite",
+        "favouring"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The three men tried many times to sneak across the border into the neighbouring country, ______ by the police each time.",
+      "choices": [
+        "had been captured",
+        "being always captured",
+        "only to be captured",
+        "unfortunately captured"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following tag questions is INCORRECT?",
+      "choices": [
+        "Carry this parcel for me, will you?",
+        "Nobody wants to go there, does he?",
+        "Few people know him, don’t they?",
+        "Everything is ready, isn’t it?"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following is INCORRECT?",
+      "choices": [
+        "A bit of flowers.",
+        "Few words.",
+        "This work.",
+        "Another two girls."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "John always feels sluggish first thing in the morning. The underlined part means _______.",
+      "choices": [
+        "sick",
+        "inactive",
+        "dizzy",
+        "drowsy"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His unfortunate appearance was offset by an attractive personality. The underlined part means all the following EXCEPT _______.",
+      "choices": [
+        "improved",
+        "made up for",
+        "balanced",
+        "compensated for"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences indicates POSSIBILITY?",
+      "choices": [
+        "The moon cannot always be at the full.",
+        "You cannot smoke inside the building.",
+        "He cannot come today.",
+        "She cannot play the piano."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "That trumpet player was certainly loud. But I wasn’t bothered by his loudness ________ by his lack of talent.",
+      "choices": [
+        "so much as",
+        "rather than",
+        "as",
+        "than"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mary and John are busy looking for a hotel for their wedding ______ .",
+      "choices": [
+        "meal",
+        "snack",
+        "refreshment",
+        "banquet"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There are as good fish in the sea ________ ever came out of it.",
+      "choices": [
+        "than",
+        "like",
+        "as",
+        "so"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In “How much do you think he earns?” how much is __________ of the sentence.",
+      "choices": [
+        "the subject",
+        "the adverbial",
+        "the object",
+        "the complement"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There has been a _______ lack of communication between the union and the management.",
+      "choices": [
+        "regretful",
+        "regrettable",
+        "regretting",
+        "regretted"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His ideas are invariably condemned as ________ by his colleagues.",
+      "choices": [
+        "imaginative",
+        "ingenious",
+        "impractical",
+        "theoretical"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The boys in the dorm _____ a coin to decide who would clean the floor.",
+      "choices": [
+        "held",
+        "tossed",
+        "put",
+        "collected"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "During the summer holiday season it is difficult to find a(n)______ room in the hotels here.",
+      "choices": [
+        "empty",
+        "vacant",
+        "free",
+        "deserted"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Facing the board of directors, he didn’t deny ______ breaking the agreement.",
+      "choices": [
+        "him",
+        "his",
+        "it",
+        "its"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There is no doubt _______ the committee has made the right decision on the housing project.",
+      "choices": [
+        "why",
+        "that",
+        "whether",
+        "when"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In his plays Shakespeare _________ his characters live through their language.",
+      "choices": [
+        "would make",
+        "had made",
+        "made",
+        "makes"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When the sentence “They had made a mess of the house” is turned into passive voice, which of the following is CORRECT?",
+      "choices": [
+        "A mess had been made in the house.",
+        "A mess had been made by them.",
+        "The house had been made a mess of.",
+        "The house had been made a mess."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "If you are an athlete, strong abdominal muscles help you ensure a strong back and freedom from injury during ______ upper-body movement.",
+      "choices": [
+        "valiant",
+        "variable",
+        "vigorous",
+        "vigilant"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "He’s ________ as a “bellyacher” — he’s always complaining about something.",
+      "choices": [
+        "who is known",
+        "whom is known",
+        "what is known",
+        "which is known"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The local newspaper has a _______ of 100,000 copies a day.",
+      "choices": [
+        "spread",
+        "circulation",
+        "motion",
+        "flow"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She remembered several occasions in the past ______ she had experienced a similar feeling.",
+      "choices": [
+        "which",
+        "before",
+        "that",
+        "when"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "This is one of the issues that deserve ______.",
+      "choices": [
+        "mentioning",
+        "being mentioned",
+        "to mention",
+        "for mention"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Tim has failed three courses this semester, so he will have to _________ them next semester.",
+      "choices": [
+        "remake",
+        "repeat",
+        "reapply",
+        "revise"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Retake",
+        "correct": false
+      }
+    },
+    {
+      "question": "The following are all correct responses to “Who told the news to the teacher?” EXCEPT",
+      "choices": [
+        "Jim did this.",
+        "Jim did so.",
+        "Jim did that.",
+        "Jim did."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "",
+        "correct": false
+      }
+    },
+    {
+      "question": "Professor Johnson is said _______ some significant advance in his research in the past year.",
+      "choices": [
+        "having made",
+        "making",
+        "to have made",
+        "to make"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Nine is to three _________ three is to one.",
+      "choices": [
+        "when",
+        "that",
+        "which",
+        "what"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Keep this reference book; it may come in _________ one day.",
+      "choices": [
+        "handy",
+        "useful",
+        "convenient",
+        "helpful"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_______ to school life was less difficult than the pupil had expected.",
+      "choices": [
+        "Adhering",
+        "Adjusting",
+        "Adopting",
+        "Acquainting"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is not so much the language ______ the cultural background that makes the book difficult to understand.",
+      "choices": [
+        "but",
+        "nor",
+        "as",
+        "like"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. conve",
+        "correct": false
+      }
+    },
+    {
+      "question": "During the TV interview, the singer announced that he was going to __________ his new album soon.",
+      "choices": [
+        "release",
+        "renew",
+        "relieve",
+        "rehearse"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The book gives a brief ________ of the course of his research up till now.",
+      "choices": [
+        "outline",
+        "reference",
+        "frame",
+        "outlook"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The police have offered a large _____ for information leading to the robber’s arrest.",
+      "choices": [
+        "award",
+        "compensation",
+        "prize",
+        "reward"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Reward",
+        "correct": false
+      }
+    },
+    {
+      "question": "John is up to his eyes in work at the moment. The underlined part means ________.",
+      "choices": [
+        "very excited",
+        "very busy",
+        "very tired",
+        "very efficient"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "______, he can now only watch it on TV at home.",
+      "choices": [
+        "Obtaining not a ticket for the match",
+        "Not obtaining a ticket for the match",
+        "Not having obtained a ticket for the match",
+        "Not obtained a ticket for the match"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "We’ve just installed two air-conditioners in our apartment, _______ should make great differences in our life next summer.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "they"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "I went there in 1984, and that was the only occasion when I ________ the journey in exactly two days.",
+      "choices": [
+        "must make",
+        "must have made",
+        "was able to make",
+        "could make"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Bottles from this region sell _______ at about $50 a case.",
+      "choices": [
+        "wholesale",
+        "totally",
+        "entirely",
+        "together"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "This sort of rude behaviour in public hardly ________ a person in your position.",
+      "choices": [
+        "becomes",
+        "fits",
+        "supports",
+        "improves"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "A: Mother, you promised to take me out. B: Well, ______",
+      "choices": [
+        "so I did!",
+        "so did I.",
+        "so I do!",
+        "so do I."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "This is not the right __________ to ask for my help; I am far too busy even to listen!",
+      "choices": [
+        "moment",
+        "situation",
+        "opportunity",
+        "circumstance"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Our experiment was conducted under optimal conditions. The underlined part means _______.",
+      "choices": [
+        "possible",
+        "proper",
+        "perfect",
+        "proposed"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "My uncle is quite worn out from years of hard work. He is no longer the man ________ he was fifteen years ago.",
+      "choices": [
+        "which",
+        "whom",
+        "who",
+        "that"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following CANNOT be used as a nominal substitute?",
+      "choices": [
+        "Much.",
+        "Neither.",
+        "One.",
+        "Quarter."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "“The man preparing the documents is the firm’s lawyer” has all the following possible meanings EXCEPT",
+      "choices": [
+        "the man who has prepared the documents…",
+        "the man who has been preparing the documents…",
+        "the man who is preparing the documents…",
+        "the man who will prepare the documents…"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following is NOT an imperative sentence?",
+      "choices": [
+        "I wish you could stay behind.",
+        "You will mind your own business!",
+        "Come and have dinner with us.",
+        "Let me drive you home, shall I?"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following is INCORRECT?",
+      "choices": [
+        "All his lectures were boring.",
+        "Her few friends are all fond of dancing.",
+        "Half his money was gone.",
+        "He invited many his friends to the party."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It was suggested that all government ministers should ________ information on their financial interests.",
+      "choices": [
+        "discover",
+        "uncover",
+        "tell",
+        "disclose"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "D",
+        "raw_output": "Disclose",
+        "correct": true
+      }
+    },
+    {
+      "question": "Many people nowadays save money to __________ for their old age.",
+      "choices": [
+        "cater",
+        "supply",
+        "provide",
+        "equip"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "It is essential that he _______ all the facts first.",
+      "choices": [
+        "is examining",
+        "will examine",
+        "examines",
+        "examine"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Slavery was ______ in America in the 19th century.",
+      "choices": [
+        "abolished",
+        "cancelled",
+        "abandoned",
+        "terminated"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The scheme was ______ when it was discovered it would be very costly.",
+      "choices": [
+        "resigned",
+        "surrendered",
+        "released",
+        "abandoned"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Most Chinese people went to work by bike within living ______ .",
+      "choices": [
+        "mind",
+        "knowledge",
+        "memory",
+        "scope"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Representatives from the companies indicated that they should go on working together in __________.",
+      "choices": [
+        "unity",
+        "entity",
+        "partners",
+        "partnership"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Men differ from animals _________ they can think and speak.",
+      "choices": [
+        "for which",
+        "for that",
+        "in that",
+        "in which"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_______ of the twins was arrested, because I saw both at a party last night.",
+      "choices": [
+        "None",
+        "Both",
+        "Neither",
+        "All"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The whole country was in ______ over the result of the elections.",
+      "choices": [
+        "suspension",
+        "suspense",
+        "suspending",
+        "suspender"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "–Why are you staring? –I’ve never seen ________ tree before.",
+      "choices": [
+        "kind of",
+        "that kind of",
+        "such kind",
+        "such"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There were 150 ________ at the international conference this summer.",
+      "choices": [
+        "spectators",
+        "viewers",
+        "participants",
+        "onlookers"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences is INCORRECT?",
+      "choices": [
+        "How strange feelings they are!",
+        "How dare you speak to me like that!",
+        "What noise they are making!",
+        "What a mess we are in!"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She answered with an ________ “No” to the request that she attend the public hearing.",
+      "choices": [
+        "eloquent",
+        "effective",
+        "emotional",
+        "emphatic"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The economic recession has meant that job __________ is a rare thing.",
+      "choices": [
+        "security",
+        "safety",
+        "protection",
+        "secureness"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "What does “He wisely refused to spend his money” mean?",
+      "choices": [
+        "It was wise of him to refuse to spend his money.",
+        "He refused to spend his money in a wise manner.",
+        "He was short of money and didn’t want to buy anything.",
+        "He refused, in a wise manner, to spend his money."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "If only I __________ play the guitar as well as you!",
+      "choices": [
+        "would",
+        "could",
+        "should",
+        "might"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She refused to ______ the door key to the landlady until she got back her deposit.",
+      "choices": [
+        "hand in",
+        "hand out",
+        "hand down",
+        "hand over"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The membership card entitled him ______ certain privileges in the club.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Your advice would be ______ valuable to him, who is now at a loss as to what to do first.",
+      "choices": [
+        "exceedingly",
+        "excessively",
+        "extensively",
+        "exclusively"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Issues of price, place, promotion, and product are ________ conventional concerns in planning marketing strategies.",
+      "choices": [
+        "these of the most",
+        "most of those",
+        "among the most",
+        "among the many of"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. conventional",
+        "correct": false
+      }
+    },
+    {
+      "question": "Susan is very hardworking, but her pay is not __________ for her work.",
+      "choices": [
+        "enough good",
+        "good enough",
+        "as good enough",
+        "good as enough"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Twelve is to three ______ four is to one.",
+      "choices": [
+        "what",
+        "as",
+        "that",
+        "like"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Among the four sentences below, Sentence ______ expresses the highest degree of possibility.",
+      "choices": [
+        "It may take a long time to find a solution to the problem.",
+        "It might take a long time to find a solution to the problem.",
+        "It could take a long time to find a solution to the problem.",
+        "It should take a long time to find a solution to the problem."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The audience ______ excited on seeing ______ favorite star glide onto the stage.",
+      "choices": [
+        "were…its",
+        "were…their",
+        "was…their",
+        "was…one’s"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "During the economic crisis, they had to cut back production and _______ workers.",
+      "choices": [
+        "lay into",
+        "lay off",
+        "lay down",
+        "lay aside"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Laid",
+        "correct": false
+      }
+    },
+    {
+      "question": "Dr Johnson is head of the department, ______ an expert in translation.",
+      "choices": [
+        "or",
+        "either",
+        "but",
+        "and"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Have you ever been in a situation _______ you know the other person is right yet you cannot agree with him?",
+      "choices": [
+        "by which",
+        "that",
+        "in where",
+        "where"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She must have been pretty ________ to fall for such an old trick.",
+      "choices": [
+        "interested",
+        "gullible",
+        "enthusiastic",
+        "shrewd"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The director tried to get the actors to ________ to the next scene by hand signals.",
+      "choices": [
+        "move on",
+        "move off",
+        "move out",
+        "move along"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Do you know Tim’s brother? He is ________ than Tim.",
+      "choices": [
+        "much more sportsman",
+        "more of a sportsman",
+        "more of sportsman",
+        "more a sportsman"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The questions that the speaker raised were well _________ the average adult.",
+      "choices": [
+        "past",
+        "on",
+        "beyond",
+        "through"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following sentences is a COMMAND?",
+      "choices": [
+        "Beg your pardon.",
+        "Have a good time.",
+        "Never do that again!",
+        "What noise you are making!"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His strong sense of humour was ______ make everyone in the room burst out laughing.",
+      "choices": [
+        "so as to",
+        "such as to",
+        "so that",
+        "such that"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized parts is used as an object?",
+      "choices": [
+        "What do you think has happened to her?",
+        "Who do you think the visiting professor is?",
+        "How much do you think he earns every month?",
+        "How quickly would you say he would come?"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "The bar in the club is for the ________ use of its members.",
+      "choices": [
+        "extensive",
+        "exclusive",
+        "inclusive",
+        "comprehensive"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Our school did not _____ for Christmas until mid-December.",
+      "choices": [
+        "break out",
+        "break down",
+        "break in",
+        "break up"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The heat in summer is no less ________ here in this mountain region.",
+      "choices": [
+        "concentrated",
+        "extensive",
+        "intense",
+        "intensive"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The following are all correct responses to “Who told the news to the teacher?” EXCEPT _______.",
+      "choices": [
+        "Bob did that",
+        "Bob did so",
+        "Bob did this",
+        "Bob did"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Finning is a cruel ______ in which the shark's fins are lopped off, and the live shark is thrown back to sea.",
+      "choices": [
+        "reality",
+        "truth",
+        "skill",
+        "practice"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. industry",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized words does NOT indicate willingness?",
+      "choices": [
+        "What will you do when you graduate?",
+        "They will be home by now.",
+        "Who will go with me?",
+        "Why will you go there alone?"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Doctors often ________ uneasiness in the people they deal with.",
+      "choices": [
+        "smell",
+        "hear",
+        "sense",
+        "touch"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "“Look at those pretty girls’ skirts” is ________ , because it is not clear whether the girls or the skirts are “pretty”.",
+      "choices": [
+        "ambiguous",
+        "hidden",
+        "indirect",
+        "indistinct"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following words can NOT be used to complete “We’ve seen the film ________”?",
+      "choices": [
+        "before",
+        "recently",
+        "lately",
+        "yet"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "As my exams are coming next week, I’ll take advantage of the weekend to ________ on some reading.",
+      "choices": [
+        "catch up",
+        "clear up",
+        "make up",
+        "pick up"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is imperative that students ________ their term papers on time.",
+      "choices": [
+        "hand in",
+        "would hand in",
+        "have to hand in",
+        "handed in"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Submit",
+        "correct": false
+      }
+    },
+    {
+      "question": "The statistics __________ that living standards in the area have improved drastically in recent times.",
+      "choices": [
+        "proves",
+        "is proving",
+        "are proving",
+        "prove"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "________ both sides accept the agreement ________ a lasting peace be established in this region.",
+      "choices": [
+        "Only if, will",
+        "If only, would",
+        "Should, will",
+        "Unless, would"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The university consistently receives a high _______ for the quality of its teaching and research.",
+      "choices": [
+        "standard",
+        "evaluation",
+        "comment",
+        "rating"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. ratings",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized phrases is INCORRECT?",
+      "choices": [
+        "The city is now ten times its original size.",
+        "I wish I had two times his strength.",
+        "The seller asked for double the usual price.",
+        "They come here four times every year."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When invited to talk about his achievements, he refused to blow his own _________ and declined to speak at the meeting.",
+      "choices": [
+        "trumpet",
+        "whistle",
+        "bugle",
+        "flute"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Last Sunday she came to visit us out of the blue. The italicized phrase means",
+      "choices": [
+        "unexpectedly",
+        "unhappily",
+        "untidily",
+        "unofficially"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "When he first started in university, he really felt at _________ with his major --- economics.",
+      "choices": [
+        "shore",
+        "bank",
+        "ocean",
+        "sea"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The sentence that expresses OFFER is",
+      "choices": [
+        "I’ll get some drinks. What’ll you have?",
+        "Does she need to book a ticket now?",
+        "May I know your name?",
+        "Can you return the book next week?"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following italicized parts indicates a predicate-object relationship?",
+      "choices": [
+        "He was reading Mary’s letter in the room.",
+        "You can buy men’s shoes in this shop.",
+        "Mrs. Blake’s passport was lost.",
+        "The enemy’s defeat brought the war to an end."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences is INCORRECT?",
+      "choices": [
+        "Physics is an important school subject.",
+        "The United States borders Canada.",
+        "The Niagara Falls is in North America.",
+        "Mumps is a kind of infectious disease."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The sentence I wish I had been more careful in spending money expresses the speaker’s ______.",
+      "choices": [
+        "hope",
+        "joy",
+        "regret",
+        "relief"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Regret",
+        "correct": false
+      }
+    },
+    {
+      "question": "This spacious room is ________ furnished with just a few articles in it.",
+      "choices": [
+        "lightly",
+        "sparsely",
+        "hardly",
+        "rarely"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized parts modifies an adverb?",
+      "choices": [
+        "Do it right now.",
+        "That was a very funny film.",
+        "I rather like my teacher.",
+        "We walked about 6 miles."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the italicized parts functions as a subject?",
+      "choices": [
+        "We never doubt that her brother is honest.",
+        "The problem is not who will go but who will stay.",
+        "You must give it back to whoever it belongs to.",
+        "It is clear that the crime was done deliberately."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "It was __________ we had hoped.",
+      "choices": [
+        "more a success than",
+        "a success more than",
+        "as much of a success as",
+        "a success as much as"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "All the rooms on the second floor have nicely ________ carpets, which are included in the price of the house.",
+      "choices": [
+        "adapted",
+        "equipped",
+        "suited",
+        "fitted"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I only know the man by ______ but I have never spoken to him.",
+      "choices": [
+        "chance",
+        "heart",
+        "sight",
+        "experience"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of in the following phrases indicates a subject-predicate relationship?",
+      "choices": [
+        "The occupation of the island.",
+        "The law of Newton.",
+        "The arrival of the tourists.",
+        "The plays of Oscar Wilde."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "We met Mary and her husband at a party two months ago. ________ we’ve had no further communication.",
+      "choices": [
+        "Thereof",
+        "Thereby",
+        "Thereafter",
+        "Thereabouts"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Do you own your apartment or are you a __________?",
+      "choices": [
+        "tenant",
+        "customer",
+        "client",
+        "proprietor"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Renter",
+        "correct": false
+      }
+    },
+    {
+      "question": "The team has been working overtime on the research project _______.",
+      "choices": [
+        "lately",
+        "just now",
+        "late",
+        "long ago"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "__________ dull he may be, he is certainly a very successful top executive.",
+      "choices": [
+        "Although",
+        "Whatever",
+        "As",
+        "However"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The child nodded, apparently content with his mother’s promise. The underlined part means",
+      "choices": [
+        "as far as one has learnt.",
+        "as far as one is concerned.",
+        "as far as one can see.",
+        "as far as one is told."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The football match was __________ because of the heavy rain.",
+      "choices": [
+        "called over",
+        "called up",
+        "called out",
+        "called off"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "______ enough time and money, the researchers would have been able to discover more in this field.",
+      "choices": [
+        "Giving",
+        "To give",
+        "Given",
+        "Being given"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_____ him tomorrow?",
+      "choices": [
+        "Why not to call on",
+        "Why don’t call on",
+        "Why not calling on",
+        "Why not call on"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "He would have finished his college education, but he ________ to quit and find a job to support his family.",
+      "choices": [
+        "had had",
+        "has",
+        "had",
+        "would have"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. had",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following sentences is INCORRECT?",
+      "choices": [
+        "They each have two tickets.",
+        "They cost twenty yuan each.",
+        "Each they have bought the same book.",
+        "They were given two magazines each."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "A couple of young people were giving out leaflets in front of the department store. The underline part means _______.",
+      "choices": [
+        "distributing",
+        "handling",
+        "dividing",
+        "arranging"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "______ should not become a serious disadvantage in life and work.",
+      "choices": [
+        "To be not tall",
+        "Not being tall",
+        "Being not tall",
+        "Not to be tall"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The following determiners can be used with both plural and uncountable nouns EXCEPT",
+      "choices": [
+        "many.",
+        "enough.",
+        "more.",
+        "such."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "______ I sympathize, I can’t really do very much to help them out of the difficulties.",
+      "choices": [
+        "As long as",
+        "As",
+        "While",
+        "Even"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mr Wells, together with all the members of his family, ________ for Europe this afternoon.",
+      "choices": [
+        "are to leave",
+        "are leaving",
+        "is leaving",
+        "leave"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "______ he needed money for a new car, he decided not to borrow it from the bank.",
+      "choices": [
+        "Much as",
+        "Much though",
+        "As much",
+        "Though much"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She seldom goes to the theatre, _______?",
+      "choices": [
+        "doesn’t she",
+        "does she",
+        "would she",
+        "wouldn’t she"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Things went well for her during her early life but in her middle age her ______ seemed to change.",
+      "choices": [
+        "affair",
+        "luck",
+        "event",
+        "chance"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. fort",
+        "correct": false
+      }
+    },
+    {
+      "question": "In order to repair barns, build fences, grow crops, and care for animals a farmer must indeed be ______.",
+      "choices": [
+        "restless",
+        "skilled",
+        "strong",
+        "versatile"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The family of the victim had to endure a long wait before the case came to trial. The underlined part means _______.",
+      "choices": [
+        "tolerate",
+        "keep",
+        "face",
+        "hold"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "It is not so much the language _______ the cultural background that makes the film difficult to understand.",
+      "choices": [
+        "but",
+        "nor",
+        "like",
+        "as"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. conve",
+        "correct": false
+      }
+    },
+    {
+      "question": "The girl cannot come to school today on account of the flu. The underlined part means _____ .",
+      "choices": [
+        "concerning",
+        "because of",
+        "as to",
+        "for"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The discovery of new oil-fields in various parts of the country filled the government with ______ hope.",
+      "choices": [
+        "eternal",
+        "infinite",
+        "ceaseless",
+        "everlasting"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Jack __________ from home for two days now, and I am beginning to worry about his safety.",
+      "choices": [
+        "has been missing",
+        "has been missed",
+        "had been missing",
+        "was missed"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mutual funds are thus best for investors who don’t want to take the time to study stocks in detail or who ______ the resources to build a portfolio.",
+      "choices": [
+        "deprive",
+        "lack",
+        "yearn",
+        "attain"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the italicized parts expresses a future tense?",
+      "choices": [
+        "My friend teaches chemistry in a school.",
+        "I’ll give it to you after I return.",
+        "What is the matter with you?",
+        "London stands on the River Thames."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "1",
+        "correct": false
+      }
+    },
+    {
+      "question": "Little __________ about her own safety, though she herself was in great danger.",
+      "choices": [
+        "she cared",
+        "she may care",
+        "may she care",
+        "did she care"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. thought",
+        "correct": false
+      }
+    },
+    {
+      "question": "For the success of the project, the company should ______ the most of the opportunities at hand.",
+      "choices": [
+        "obtain",
+        "grasp",
+        "catch",
+        "make"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Seize",
+        "correct": false
+      }
+    },
+    {
+      "question": "The student said there were a few points in the essay he ________ impossible to comprehend.",
+      "choices": [
+        "had found",
+        "finds",
+        "has found",
+        "would find"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It will take us twenty minutes to get to the railway station, __________ traffic delays.",
+      "choices": [
+        "acknowledging",
+        "affording",
+        "allowing for",
+        "accounting for"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "__________ the boss says, it is unreasonable to ask me to work overtime without pay.",
+      "choices": [
+        "Whatever",
+        "Whenever",
+        "Whichever",
+        "However"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The government has promised to do ________ lies in its power to ease the hardships of the victims in the flood-stricken area.",
+      "choices": [
+        "however",
+        "whichever",
+        "whatever",
+        "wherever"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Victoria bumped into her brother quite by chance in the supermarket. The underlined word means ________.",
+      "choices": [
+        "risk",
+        "opportunity",
+        "possibility",
+        "luck"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The reception was attended by __________ members of the local community.",
+      "choices": [
+        "excellent",
+        "conspicuous",
+        "prominent",
+        "noticeable"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The new colleague _______ to have worked in several big corporations before he joined our company.",
+      "choices": [
+        "confesses",
+        "declares",
+        "claims",
+        "confirms"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She is a better speaker than ______ in the class.",
+      "choices": [
+        "all the girls",
+        "the other boys",
+        "other any girl",
+        "any boy"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Nancy’s gone to work but her car’s still there. She _________ by bus.",
+      "choices": [
+        "must have gone",
+        "should have gone",
+        "ought to have gone",
+        "could have gone"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "It’s high time we __________ cutting down the rainforests.",
+      "choices": [
+        "stopped",
+        "had to stop",
+        "shall stop",
+        "stop"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The teacher ________ expects his students to pass the university entrance examination.",
+      "choices": [
+        "confidentially",
+        "proudly",
+        "assuredly",
+        "confidently"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Expects",
+        "correct": false
+      }
+    },
+    {
+      "question": "There are still many problems ahead of us, but by this time next year we can see light at the end of the ________.",
+      "choices": [
+        "battle",
+        "day",
+        "road",
+        "tunnel"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Tunnel",
+        "correct": false
+      }
+    },
+    {
+      "question": "After working for the firm for ten years, he finally __________ the rank of deputy director.",
+      "choices": [
+        "achieved",
+        "approached",
+        "attained",
+        "acquired"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The head of the Museum was ______ and let us actually examine the ancient manuscripts.",
+      "choices": [
+        "promising",
+        "agreeing",
+        "pleasing",
+        "obliging"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "________, I’ll marry him all the same.",
+      "choices": [
+        "Was he rich or poor",
+        "Even if he is a socialist",
+        "Being a socialist",
+        "Since he is a socialist"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The experiment requires more money than _______ .",
+      "choices": [
+        "have been put in",
+        "being put in",
+        "has been put in",
+        "to be put in"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The Attorney General ordered a federal autopsy of Brown’s body, seeking to ______ the family and community there would be a thorough investigation into his death.",
+      "choices": [
+        "ensure",
+        "assure",
+        "insure",
+        "ascertain"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The teacher told the students to stay in the classroom and they did ________.",
+      "choices": [
+        "absolutely",
+        "accidentally",
+        "accordingly",
+        "accurately"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "“I am leaving the country soon,” he told a ______ convened group of reporters.",
+      "choices": [
+        "especially",
+        "particularly",
+        "specially",
+        "specifically"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The doctor said that the gash in his cheek required ten stitches. The underlined part means _______.",
+      "choices": [
+        "lump",
+        "depression",
+        "swelling",
+        "cut"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The party’s reduced vote was _______ of lack of support for its policies.",
+      "choices": [
+        "indicative",
+        "positive",
+        "revealing",
+        "evident"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There used to be a petrol station near the park, __________?",
+      "choices": [
+        "didn’t it",
+        "doesn’t there",
+        "usedn’t it?",
+        "didn’t there"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "He turned his back on them when they most needed him. The underlined part means _______.",
+      "choices": [
+        "criticized",
+        "ignored",
+        "betrayed",
+        "deceived"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The product contains no _______ colours, flavours, or preservatives.",
+      "choices": [
+        "fake",
+        "false",
+        "artificial",
+        "wrong"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "________, I’ll marry him all the same.",
+      "choices": [
+        "Was he rich or poor",
+        "Whether rich or poor",
+        "Were he rich or poor",
+        "Be he rich or poor"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The additional work will take ________ weeks.",
+      "choices": [
+        "the other",
+        "another two",
+        "other two",
+        "the more"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The party, __________ I was the guest of honour, was extremely enjoyable.",
+      "choices": [
+        "by which",
+        "for which",
+        "to which",
+        "at which"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Because of the economic crisis, industrial output in the region remained ________.",
+      "choices": [
+        "motionless",
+        "inactive",
+        "stagnant",
+        "immobile"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "She was so fat that she could only just __________ through the door.",
+      "choices": [
+        "assemble",
+        "appear",
+        "squeeze",
+        "gather"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The _______ family in Chinese cities now spends more money on housing than before.",
+      "choices": [
+        "normal",
+        "average",
+        "usual",
+        "general"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The computer can be programmed to ______ a whole variety of tasks.",
+      "choices": [
+        "assign",
+        "tackle",
+        "realize",
+        "solve"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is necessary that he ________ the assignment without delay.",
+      "choices": [
+        "hand in",
+        "hands in",
+        "must hand in",
+        "has to hand in"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "Complete the",
+        "correct": false
+      }
+    },
+    {
+      "question": "The president explained that the purpose of taxation was to ________ government spending.",
+      "choices": [
+        "finance",
+        "expand",
+        "enlarge",
+        "budget"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She managed to save _______ she could out of her wages to help her brother.",
+      "choices": [
+        "how little money",
+        "so little money",
+        "such little money",
+        "what little money"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It was really ________ of you to remember my birthday.",
+      "choices": [
+        "grateful",
+        "thoughtful",
+        "considerable",
+        "generous"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The _____ of the word is unknown, but it is certainly not from Greek.",
+      "choices": [
+        "origin",
+        "generation",
+        "descent",
+        "cause"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences is grammatically INCORRECT?",
+      "choices": [
+        "Politics are the art or science of government.",
+        "Ten miles seems like a long walk to me.",
+        "Mumps is a kind of infectious disease.",
+        "All the furniture has arrived undamaged."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Everyone in the office knows that Melinda takes infinite care over her work. The underlined part means",
+      "choices": [
+        "limited.",
+        "unnecessary",
+        "overdue",
+        "much."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "All her cousins and their children have fair hair. The underlined part means _______.",
+      "choices": [
+        "fine",
+        "dark",
+        "thick",
+        "light"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The new measure will reduce the chance of serious injury in the event of an accident. The underlined part means",
+      "choices": [
+        "if an accident can be prevented.",
+        "if an accident happens.",
+        "before an accident.",
+        "during an accident."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "My cousin likes eating very much, but he isn’t very _______ about the food he eats.",
+      "choices": [
+        "special",
+        "peculiar",
+        "particular",
+        "specific"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "I must leave now. ________, if you want that book I’ll bring it next time.",
+      "choices": [
+        "Accidentally",
+        "Incidentally",
+        "Eventually",
+        "Naturally"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I couldn’t sleep last night because the tap in the bathroom was ________.",
+      "choices": [
+        "draining",
+        "dropping",
+        "spilling",
+        "dripping"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When the sentence “Shall I drive you to the airport first?” is turned into indirect speech, which of the following is most appropriate?",
+      "choices": [
+        "He agreed to drive me to the airport first.",
+        "He offered to drive me to the airport first.",
+        "He advised me to go to the airport first.",
+        "He suggested that I drive to the airport first."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "A great amount of work has gone into __________ the Cathedral to its previous splendour.",
+      "choices": [
+        "refreshing",
+        "restoring",
+        "renovating",
+        "renewing"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The indoor swimming pool seems to be a great deal more luxurious than ______.",
+      "choices": [
+        "is necessary",
+        "being necessary",
+        "to be necessary",
+        "it is necessary"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "After a long delay, she ________ replying to my e-mail.",
+      "choices": [
+        "got away with",
+        "got back at",
+        "got by",
+        "got round to"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is not so much the language ________ the cultural background that makes the book difficult to understand.",
+      "choices": [
+        "as",
+        "nor",
+        "but",
+        "like"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. conve",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following is a stative verb?",
+      "choices": [
+        "Drink",
+        "Close",
+        "Rain",
+        "Belong"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized phrases indicates CAUSE?",
+      "choices": [
+        "Why don’t you do it for the sake of your friends?",
+        "I wish I could write as well as you.",
+        "For all his efforts, he didn’t get an A.",
+        "Her eyes were red from excessive reading."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Quality is _________ counts most.",
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "where"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "His plan is carefully prepared and full of details, so it is a very ________ one.",
+      "choices": [
+        "elaborate",
+        "refined",
+        "ambitious",
+        "complex"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Thorough",
+        "correct": false
+      }
+    },
+    {
+      "question": "If you explained the situation to your solicitor, he ________ able to advise you much better than I can.",
+      "choices": [
+        "would be",
+        "will have been",
+        "was",
+        "were"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following italicized phrases indicates a subject-predicate relation (主谓关系)?",
+      "choices": [
+        "Mr Smith’s passport has been issued.",
+        "The visitor’s arrival was reported in the news.",
+        "John’s travel details have not been finalized.",
+        "The new bookstore sells children’s stories."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The chief of surgery became committee chairman by virtue of ______.",
+      "choices": [
+        "age",
+        "service",
+        "seniority",
+        "rank"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The team’s efforts to score were ______ by the opposing goalkeeper.",
+      "choices": [
+        "frustrated",
+        "prevented",
+        "discouraged",
+        "accomplished"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The city council is planning a huge road-building programme to ease congestion. The underlined part means _______.",
+      "choices": [
+        "calm",
+        "relieve",
+        "comfort",
+        "still"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Intellect is to the mind ______ sight is to the body.",
+      "choices": [
+        "what",
+        "as",
+        "that",
+        "like"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. is",
+        "correct": true
+      }
+    },
+    {
+      "question": "That was not the first time he ________ us. I think it’s high time we ________ strong actions against him.",
+      "choices": [
+        "betrayed…take",
+        "had betrayed…took",
+        "has betrayed…took",
+        "has betrayed…take"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "deceived",
+        "correct": false
+      }
+    },
+    {
+      "question": "Our office has recently ________ to a new computer system.",
+      "choices": [
+        "altered",
+        "converted",
+        "transformed",
+        "modified"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The interviewers were impressed by the high calibre of the applicants for the job. The underlined part means _______.",
+      "choices": [
+        "quality",
+        "criterion",
+        "qualification",
+        "level"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "He plays tennis to the ________ of all other sports.",
+      "choices": [
+        "eradication",
+        "exclusion",
+        "extension",
+        "inclusion"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Winter is the __________ season at most hotels in this seaside town, because very few tourists come to stay.",
+      "choices": [
+        "slow",
+        "slack",
+        "low",
+        "quiet"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The fact that the management is trying to reach agreement ______ five separate unions has led to long negotiations.",
+      "choices": [
+        "over",
+        "upon",
+        "in",
+        "with"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following statements is INCORRECT?",
+      "choices": [
+        "Five miles seem like a long walk to me.",
+        "Ten dollars was stolen from the cash register.",
+        "Either my sister or my brother is coming.",
+        "Only one out of six were present at the meeting."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In order to raise money, Aunt Nicola had to _____ with some of her most treasured possessions.",
+      "choices": [
+        "divide",
+        "separate",
+        "part",
+        "abandon"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Sell",
+        "correct": false
+      }
+    },
+    {
+      "question": "“It seems that she was there at the conference.” The sentence means that",
+      "choices": [
+        "she seems to be there at the conference.",
+        "she seemed to be there at the conference.",
+        "she seems to have been there at the conference.",
+        "she seemed to being there at the conference."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences expresses a fact?",
+      "choices": [
+        "Mary and her son must be home by now.",
+        "Careless reading must give poor results.",
+        "He must be working late at the office.",
+        "It’s getting late, and I must leave now."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Thousands of ________ at the stadium came to their feet to pay tribute to an outstanding performance.",
+      "choices": [
+        "audience",
+        "participants",
+        "spectators",
+        "observers"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Spect",
+        "correct": false
+      }
+    },
+    {
+      "question": "With __________ exceptions, the former president does not appear in public now.",
+      "choices": [
+        "rare",
+        "unusual",
+        "extraordinary",
+        "unique"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Scientific research results can now be quickly ______ to factory production.",
+      "choices": [
+        "used",
+        "applied",
+        "tried",
+        "practiced"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Who ___________ was coming to see me in my office this afternoon?",
+      "choices": [
+        "you said",
+        "did you say",
+        "did you say that",
+        "you did say"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Our school library is ________ closed for repairs.",
+      "choices": [
+        "shortly",
+        "quickly",
+        "temporarily",
+        "rapidly"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Her career has _______ a number of activities – composing, playing and acting.",
+      "choices": [
+        "held",
+        "produced",
+        "embraced",
+        "combined"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following italicized parts is a subject clause (主语从句)?",
+      "choices": [
+        "We are quite certain that we will get there in time.",
+        "He has to face the fact that there will be no pay rise this year.",
+        "She said that she had seen the man earlier that morning.",
+        "It is sheer luck that the miners are still alive after ten days."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Please pardon _______ you.",
+      "choices": [
+        "my disturbing",
+        "disturbing",
+        "me to disturb",
+        "that I disturb"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "When you have finished with that book, don't forget to put it back on the shelf, _______?",
+      "choices": [
+        "will you",
+        "do you",
+        "don't you",
+        "won't you"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The couple ______ their old house and sold it for a vast profit.",
+      "choices": [
+        "did for",
+        "did in",
+        "did up",
+        "did with"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mary sat at the table, looked at the plate and ________ her lips.",
+      "choices": [
+        "smacked",
+        "opened",
+        "parted",
+        "separated"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Licked",
+        "correct": false
+      }
+    },
+    {
+      "question": "The patterns of spoken language are ______ from those of writing.",
+      "choices": [
+        "distinct",
+        "distinctive",
+        "distinguished",
+        "distinguishing"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "We all know that Mary has had a strict __________.",
+      "choices": [
+        "growth",
+        "upbringing",
+        "development",
+        "cultivation"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "For the advertised position, the company offers a(n)________ salary and benefits package.",
+      "choices": [
+        "generous",
+        "plentiful",
+        "abundant",
+        "sufficient"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The flags in the stadium ______ in the wind.",
+      "choices": [
+        "flapped",
+        "moved",
+        "shook",
+        "stirred"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "He _______ unwisely, but he was at least trying to do something helpful.",
+      "choices": [
+        "may have acted",
+        "must have acted",
+        "should act",
+        "would act"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "In phrases like freezing cold, burning hot, or soaking wet, the –ING participle is used",
+      "choices": [
+        "as a command.",
+        "as a condition.",
+        "for concession.",
+        "for emphasis."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "School started on a _______ cold day in February.",
+      "choices": [
+        "severe",
+        "bitter",
+        "such",
+        "frozen"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "All the President’s Men _______ one of the important books for scholars who study the Watergate Scandal.",
+      "choices": [
+        "remain",
+        "remained",
+        "remains",
+        "is remaining"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following best explains the meaning of “Shall we buy the tickets first”?",
+      "choices": [
+        "He said that we were going to buy the tickets first.",
+        "He requested that we buy the tickets first.",
+        "He suggested that we buy the tickets first.",
+        "He advised us to buy the tickets first."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The chairman of the company said that new techniques had ______ improved their production efficiency.",
+      "choices": [
+        "violently",
+        "severely",
+        "extremely",
+        "radically"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I am surprised __________ this city is a dull place to live in.",
+      "choices": [
+        "that you should think",
+        "by what you are thinking",
+        "that you would think",
+        "with what you were thinking"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The drink was packaged in champagne bottles and was being __________ as the real stuff.",
+      "choices": [
+        "passed out",
+        "passed by",
+        "passed over",
+        "passed off"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Linda was ________ the experiment a month ago, but she changed her mind at the last minute.",
+      "choices": [
+        "to start",
+        "to have started",
+        "to be starting",
+        "to have been starting"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The children prefer camping in the mountains ____ an indoor activity.",
+      "choices": [
+        "to",
+        "than",
+        "for",
+        "with"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "They overcame all the difficulties and completed the project two months ahead of time, _________ is something we had not expected.",
+      "choices": [
+        "which",
+        "it",
+        "that",
+        "what"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following italicized parts indicates a subject-verb relation?",
+      "choices": [
+        "The man has a large family to support.",
+        "She had no wish to quarrel with her brother.",
+        "He was the last guest to leave.",
+        "Mary needs a friend to talk to."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The customer expressed her ______ for that broad hat.",
+      "choices": [
+        "disapproval",
+        "distaste",
+        "dissatisfaction",
+        "dismay"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The speaker was very good at _____ his ideas during the discussion.",
+      "choices": [
+        "putting aside",
+        "putting across",
+        "putting back",
+        "putting off"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "What’s the chance of ________ a general election this year?",
+      "choices": [
+        "there being",
+        "there to be",
+        "there be",
+        "there going to be"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "We should always bear in mind that ______ decisions often result in serious consequences.",
+      "choices": [
+        "urgent",
+        "instant",
+        "prompt",
+        "hasty"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The ______ that sport builds character is well accepted by people nowadays.",
+      "choices": [
+        "argument",
+        "issue",
+        "point",
+        "sentence"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Our family doctor’s clinic __________ at the junction of two busy roads.",
+      "choices": [
+        "rests",
+        "stands",
+        "stays",
+        "seats"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "As there was no road, the travelers ________up a rocky slope on their way back.",
+      "choices": [
+        "ran",
+        "hurried",
+        "scrambled",
+        "crawled"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The Minister of Finance is believed ________ of imposing new taxes to raise extra revenue.",
+      "choices": [
+        "that he is thinking",
+        "to be thinking",
+        "that he is to think",
+        "to think"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "That outburst at the meeting was ______ of his bad temper.",
+      "choices": [
+        "illustrative",
+        "explanatory",
+        "expository",
+        "revealing"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Yesterday my aunt bought some new _____ for her flat at the seaside.",
+      "choices": [
+        "furniture",
+        "furnitures",
+        "possession",
+        "possessions"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "There _______ nothing more for discussion, the meeting came to an end half an hour earlier.",
+      "choices": [
+        "to be",
+        "to have been",
+        "being",
+        "be"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mr. Brown’s condition looks very serious and it is doubtful if he will ________.",
+      "choices": [
+        "pull back",
+        "pull up",
+        "pull through",
+        "pull out"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The scientists have made an __________ study of the viruses that cause the disease.",
+      "choices": [
+        "exhausted",
+        "exhausting",
+        "exhaustive",
+        "exhaustion"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_______ and business leaders were delighted at the decision to hold the national motor fair in the city.",
+      "choices": [
+        "Civil",
+        "Civilized",
+        "Civilian",
+        "Civic"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized parts is used as an object complement?",
+      "choices": [
+        "The front door remained locked.",
+        "The boy looked disappointed.",
+        "Nancy appeared worried.",
+        "He seemed to have no money left."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "She would have been more agreeable if she had changed a little bit, _________?",
+      "choices": [
+        "hadn’t she",
+        "hasn’t she",
+        "wouldn’t she",
+        "didn’t she"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "There is no doubt ________ the couple did the right thing in coming back home earlier than planned.",
+      "choices": [
+        "whether",
+        "that",
+        "why",
+        "when"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Your ideas, __________, seem unusual to me.",
+      "choices": [
+        "like her",
+        "like hers",
+        "similar to her",
+        "similar to herself"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The student said there were a few points in the essay he __________ impossible to comprehend.",
+      "choices": [
+        "has found",
+        "was finding",
+        "had found",
+        "would find"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Whenever possible, Ian ___________ how well he speaks Japanese.",
+      "choices": [
+        "shows up",
+        "shows around",
+        "shows off",
+        "shows out"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Israel and Hamas had reached a deal on extending the ______ ceasefire by an extra 24 hours until Tuesday at midnight.",
+      "choices": [
+        "contemporary",
+        "makeshift",
+        "spontaneous",
+        "temporary"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "On the road motorists should be aware of cyclists and be _________ towards them.",
+      "choices": [
+        "considerable",
+        "considering",
+        "considerate",
+        "considered"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "He is fed up with the same old dreary routine, and wants to quit his job. The underlined part means",
+      "choices": [
+        "hard.",
+        "tiring.",
+        "long.",
+        "dull."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "When one has good health, _______ should feel fortunate.",
+      "choices": [
+        "you",
+        "she",
+        "he",
+        "we"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Which of the following sentences expresses a future action?",
+      "choices": [
+        "Lucy is continually finding fault with her sister.",
+        "We are meeting the visitors after the performance.",
+        "The coach is now crossing the Garden Bridge.",
+        "I’m hoping that you’ll give us some advice."
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "________ at in his way, the situation doesn’t seem so desperate.",
+      "choices": [
+        "Looking",
+        "Looked",
+        "Being looked",
+        "To look"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "For some time now, world leaders _______ out the necessity for agreement on arms reduction.",
+      "choices": [
+        "had been pointing",
+        "have been pointing",
+        "were pointing",
+        "pointed"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Once a picture is proved to be a forgery, it becomes quite ________.",
+      "choices": [
+        "invaluable",
+        "priceless",
+        "unworthy",
+        "worthless"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "If your car ______ any attention during the first 12 months, take it to an authorised dealer.",
+      "choices": [
+        "shall need",
+        "should need",
+        "would need",
+        "will need"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_______ for the fact that she broke her leg, she might have passed the exam.",
+      "choices": [
+        "Had it not been",
+        "Hadn’t it been",
+        "Was it not",
+        "Were it not"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "AIDS is said _______ the number-one killer of both men and women over the past few years in that region.",
+      "choices": [
+        "being",
+        "to be",
+        "to have been",
+        "having been"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The medical experts warned the authorities of the danger of diseases in the ________ of the earthquake.",
+      "choices": [
+        "consequence",
+        "aftermath",
+        "result",
+        "effect"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "______ your advice, I would have made the wrong decision.",
+      "choices": [
+        "Hadn’t it been for",
+        "Had it not been for",
+        "Had it been for",
+        "Had not it been for"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "________ you ________ further problems with your printer, contact your dealer for advice.",
+      "choices": [
+        "If, had",
+        "Have, had",
+        "Should, have",
+        "In case, had"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The company has capitalized _________ the error of judgment made by its business competitor.",
+      "choices": [
+        "in",
+        "over",
+        "with",
+        "on"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His _________ in gambling has eventually brought about his ruin.",
+      "choices": [
+        "indulgence",
+        "habit",
+        "action",
+        "engagement"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. fort",
+        "correct": false
+      }
+    },
+    {
+      "question": "He was _____ to tell the truth even to his closest friend.",
+      "choices": [
+        "too much of a coward",
+        "too much the coward",
+        "a coward enough",
+        "enough of a coward"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Hon",
+        "correct": false
+      }
+    },
+    {
+      "question": "There is no conceivable reason why there should be any difficulty during the project. The underlined part can be replaced by all the following EXCEPT _______.",
+      "choices": [
+        "thinkable",
+        "imaginable",
+        "possible",
+        "observable"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Fool ______ Jerry is, he could not have done such a thing.",
+      "choices": [
+        "who",
+        "as",
+        "like",
+        "that"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Above the trees are the hills, ___________ magnificence the river faithfully reflects on the surface.",
+      "choices": [
+        "where",
+        "of whose",
+        "whose",
+        "which"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. magn",
+        "correct": true
+      }
+    },
+    {
+      "question": "The multinational corporation was making a take-over _______ for a property company.",
+      "choices": [
+        "application",
+        "bid",
+        "proposal",
+        "suggestion"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "What a nice day! How about the three of us __________ a walk in the park nearby?",
+      "choices": [
+        "to take",
+        "take",
+        "taking",
+        "to be taking"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "He asked me to lend him some money, which I agreed to do, ________ that he paid me back the following week.",
+      "choices": [
+        "on occasion",
+        "on purpose",
+        "on condition",
+        "only if"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The police department came under strong criticism for both the death of an unarmed man and its handling of the ______.",
+      "choices": [
+        "consequence",
+        "outcome",
+        "result",
+        "aftermath"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The employers prepared, with all due _____, for a conference with the Trade Unions.",
+      "choices": [
+        "caution",
+        "concern",
+        "certainty",
+        "consideration"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Children who stay away from school do ________ for different reasons.",
+      "choices": [
+        "them",
+        "/",
+        "it",
+        "theirs"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Suffer",
+        "correct": false
+      }
+    },
+    {
+      "question": "______ is not a serious disadvantage in life.",
+      "choices": [
+        "To be not tall",
+        "Not to be tall",
+        "Being not tall",
+        "Not being tall"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "_________ he wanted to go out with his friends at the weekend, he had to stay behind to finish his assignment.",
+      "choices": [
+        "Much though",
+        "Much as",
+        "As much",
+        "Though much"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. He",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following italicized phrases indicates purpose?",
+      "choices": [
+        "She said it for fun, but others took her seriously.",
+        "For all its effort, the team didn’t win the match.",
+        "Linda has worked for the firm for twenty years.",
+        "He set out for Beijing yesterday."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The local police are authorized to ______ anyone's movements as they think fit.",
+      "choices": [
+        "pause",
+        "halt",
+        "repel",
+        "keep"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The majority of nurses are women, but in the higher ranks of the medical profession women are in a ________.",
+      "choices": [
+        "minority",
+        "scarcity",
+        "rarity",
+        "minimum"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I can’t go – for one thing, I have no money, and _____ , I have too much work.",
+      "choices": [
+        "what’s more",
+        "as well",
+        "for another",
+        "in addition"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "You can go to a travel agency and ask for a holiday ________.",
+      "choices": [
+        "introduction",
+        "advertisement",
+        "book",
+        "brochure"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. package",
+        "correct": false
+      }
+    },
+    {
+      "question": "Fool ______ Michael is, he could not have done such a thing.",
+      "choices": [
+        "who",
+        "as",
+        "that",
+        "like"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The thieves fled with the local police close on their __________.",
+      "choices": [
+        "backs",
+        "necks",
+        "toes",
+        "heels"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The food is good at this hotel, but the _____ is poor; the waiters don’t seem to be well trained.",
+      "choices": [
+        "maintenance",
+        "repair",
+        "charge",
+        "service"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "A(n) _____ shape has four straight sides at 90°to each other, two of which are much longer than the other two.",
+      "choices": [
+        "square",
+        "oval",
+        "oblong",
+        "circular"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Bus services between Town Centre and Newton Housing Estate will be _________ until the motorway is repaired.",
+      "choices": [
+        "discontinued",
+        "suspended",
+        "halted",
+        "ceased"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Suspend",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is not uncommon for there ________ problems of communication between the old and the young.",
+      "choices": [
+        "being",
+        "would be",
+        "be",
+        "to be"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The priest made the ________ of the cross when he entered the church.",
+      "choices": [
+        "mark",
+        "signal",
+        "sign",
+        "gesture"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The police let him go, because they didn’t find him guilty _____ the murder.",
+      "choices": [
+        "of",
+        "in",
+        "over",
+        "on"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The court would not accept his appeal unless _______ evidence is provided.",
+      "choices": [
+        "definite",
+        "conclusive",
+        "eventual",
+        "concluding"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "There is no doubt ______ the company has made the right decision on the sales project.",
+      "choices": [
+        "why",
+        "that",
+        "whether",
+        "when"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the following sentences is INCORRECT?",
+      "choices": [
+        "All his lectures are very interesting.",
+        "Half their savings were gone.",
+        "Many his friends came to the party.",
+        "Both his sisters are nurses."
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "If only the patient ________ a different treatment instead of using the antibiotics, he might still be alive now.",
+      "choices": [
+        "had received",
+        "received",
+        "should receive",
+        "were receiving"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Davis accepted the defeat in the semi-final with good grace. The underlined part is closest in meaning to _______.",
+      "choices": [
+        "cheerfully",
+        "wholeheartedly",
+        "politely",
+        "quietly"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "I can’t put up with ______.",
+      "choices": [
+        "that friend of you",
+        "that friend of yours",
+        "the friend of you",
+        "the friend of yours"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Share prices on the Stock Exchange plunged sharply in the morning but __________ slightly in the afternoon.",
+      "choices": [
+        "regained",
+        "recovered",
+        "restored",
+        "revived"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Jimmy earns his living by ________ works of art in the museum.",
+      "choices": [
+        "recovering",
+        "restoring",
+        "renewing",
+        "reviving"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "As the manager was away on a business trip, I was asked to _____ the weekly staff meeting.",
+      "choices": [
+        "preside",
+        "introduce",
+        "chair",
+        "dominate"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "She __________ fifty or so when I first met her at a conference.",
+      "choices": [
+        "had been",
+        "must be",
+        "has been",
+        "must have been"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The old couple will never _______ the loss of their son.",
+      "choices": [
+        "get over",
+        "get away",
+        "get off",
+        "get across"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Which of the italicized parts indicates CONTRAST?",
+      "choices": [
+        "She opened the door and quietly went in.",
+        "Think it over again and you’ll get an answer.",
+        "Victoria likes music and Sam is fond of sports.",
+        "He is somewhat arrogant, and I don’t like this."
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A",
+        "correct": false
+      }
+    },
+    {
+      "question": "Much as ________, I couldn’t lend him the money because I simply didn’t have that much spare cash.",
+      "choices": [
+        "I would have liked to",
+        "I would like to have",
+        "I should have to like",
+        "I should have liked to"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "After ______ seemed an endless wait, it was her turn to enter the personnel manager’s office.",
+      "choices": [
+        "that",
+        "there",
+        "what",
+        "it"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A. the",
+        "correct": false
+      }
+    },
+    {
+      "question": "The Olympic Games ______ in 776 B.C. in Olympia, a small town in Greece.",
+      "choices": [
+        "originated",
+        "stemmed",
+        "derived",
+        "descended"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Overpopulation poses a terrible threat to the human race. Yet it is probably ________ a threat to the human race than environmental destruction.",
+      "choices": [
+        "no more",
+        "not more",
+        "even more",
+        "much more"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "If it ______ tomorrow, the match would be put off.",
+      "choices": [
+        "was to rain",
+        "were to rain",
+        "was raining",
+        "had rained"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Rains.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Sally was a bit shy, but the teacher found her quite _________ discussing a recent film with others.",
+      "choices": [
+        "at home",
+        "at most",
+        "at house",
+        "at heart"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "The job of a student accommodation officer __________ a great many visits to landladies.",
+      "choices": [
+        "concerns",
+        "offers",
+        "asks",
+        "involves"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "She really wanted to say something at the meeting, but eventually ______ from it.",
+      "choices": [
+        "refrained",
+        "prevented",
+        "limited",
+        "restricted"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The patient’s progress was very encouraging as he could _____ get out of bed without help.",
+      "choices": [
+        "nearly",
+        "hardly",
+        "merely",
+        "barely"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C. was",
+        "correct": false
+      }
+    },
+    {
+      "question": "Mercifully, I was able to complete all I had to do within a few days. The underlined part means ______.",
+      "choices": [
+        "efficiently",
+        "surprisingly",
+        "fortunately",
+        "shortly"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I’m surprised they are no longer on speaking terms. It’s not like either of them to bear a ________.",
+      "choices": [
+        "disgust",
+        "curse",
+        "grudge",
+        "hatred"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Due to personality _______ the two colleagues never got on well in work.",
+      "choices": [
+        "contradiction",
+        "conflict",
+        "confrontation",
+        "competition"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is imperative that the government __________ more investment into the shipbuilding industry.",
+      "choices": [
+        "attracts",
+        "shall attract",
+        "attract",
+        "has to"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Personal computers are no longer something beyond the ordinary people; they are ________ available these days.",
+      "choices": [
+        "promptly",
+        "instantly",
+        "readily",
+        "quickly"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": true
+      }
+    },
+    {
+      "question": "He feels that he is not yet ________ to travel abroad.",
+      "choices": [
+        "too strong",
+        "enough strong",
+        "so strong",
+        "strong enough"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "At last night’s party Larry said something that I thought was beyond me. The underlined part means",
+      "choices": [
+        "I couldn’t understand.",
+        "I was unable to do.",
+        "I couldn’t tolerate.",
+        "I was unable to stop."
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "At three thousand feet, wide plains begin to appear, and there is never a moment when some distant mountain is not _________.",
+      "choices": [
+        "on view",
+        "at a glance",
+        "on the scene",
+        "in sight"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "______ to unplugging the alarm clock and trusting your ability to wake on time on your own, you should probably ease yourself into the new arrangement by keeping a very regular schedule for several weeks.",
+      "choices": [
+        "Due",
+        "Prior",
+        "Related",
+        "Thanks"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "It is an offence to show __________ against people of different races.",
+      "choices": [
+        "distinction",
+        "difference",
+        "separation",
+        "discrimination"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": null,
+        "raw_output": "Hate",
+        "correct": false
+      }
+    },
+    {
+      "question": "His expenditure on holidays and luxuries is rather high in ______ to his income.",
+      "choices": [
+        "comparison",
+        "proportion",
+        "association",
+        "calculation"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The police had difficulty in ________ the fans from rushing on to the stage to take photos with the singer.",
+      "choices": [
+        "limiting",
+        "restraining",
+        "confining",
+        "restricting"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "You can actually see the deer at close range while driving through that area. The italicized phrase means ___________.",
+      "choices": [
+        "clearly",
+        "very near",
+        "quickly",
+        "very hard"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The Foreign Secretary tried to ______ doubts about his handling of the crisis.",
+      "choices": [
+        "dispel",
+        "expel",
+        "repel",
+        "quell"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "I’ve never been to Lhasa, but that’s the city _______.",
+      "choices": [
+        "I’d most like to visit",
+        "which I like to visit mostly",
+        "where I like to visit",
+        "I’d like much to visit"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": true
+      }
+    },
+    {
+      "question": "Had Judy been more careful on the maths exam, she _________ much better results now.",
+      "choices": [
+        "would be getting",
+        "could have got",
+        "must get",
+        "would get"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "‘You ________ borrow my notes provided you take care of them,’ I told my friend.",
+      "choices": [
+        "could",
+        "should",
+        "must",
+        "can"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The scientists have absolute freedom as to what research they think it best to _______ .",
+      "choices": [
+        "engage",
+        "devote",
+        "seek",
+        "pursue"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Professor Johnson’s retirement ________ from next January.",
+      "choices": [
+        "carries into effect",
+        "takes effect",
+        "has effect",
+        "puts into effect"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Fat cannot change into muscle ______ muscle changes into fat.",
+      "choices": [
+        "any more than",
+        "no more than",
+        "no less than",
+        "much more than"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "B",
+        "raw_output": "B.",
+        "correct": false
+      }
+    },
+    {
+      "question": "His mother retired early on account of poor health. The underlined part means _______.",
+      "choices": [
+        "despite",
+        "with",
+        "because of",
+        "according to"
+      ],
+      "ground_truth": "C",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "After the heavy rain, a builder was called to repair the roof, which was __________.",
+      "choices": [
+        "leaking",
+        "trickling",
+        "dripping",
+        "floating"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "Fool ______ Jane is, she could not have done such a thing.",
+      "choices": [
+        "who",
+        "as",
+        "that",
+        "like"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The earthquake refugees are ______ for food and blankets.",
+      "choices": [
+        "desirous",
+        "ambitious",
+        "seriously off",
+        "badly off"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "He is quite worn out from years of hard work. He is not the man _________ he was twenty years ago.",
+      "choices": [
+        "which",
+        "that",
+        "who",
+        "whom"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "We realized that he was under great ________, so we took no notice of his bad temper.",
+      "choices": [
+        "excitement",
+        "stress",
+        "crisis",
+        "nervousness"
+      ],
+      "ground_truth": "B",
+      "with_question": {
+        "prediction": "A",
+        "raw_output": "A.",
+        "correct": false
+      }
+    },
+    {
+      "question": "According to the new tax law, any money earned over that level is taxed at the ________ of 59 per cent.",
+      "choices": [
+        "ratio",
+        "percentage",
+        "proportion",
+        "rate"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "The operation could _____ her life by two or three years.",
+      "choices": [
+        "prolong",
+        "increase",
+        "expand",
+        "continue"
+      ],
+      "ground_truth": "A",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    },
+    {
+      "question": "In the face of unexpected difficulties, he demonstrated a talent for quick, ________ action.",
+      "choices": [
+        "determining",
+        "defensive",
+        "demanding",
+        "decisive"
+      ],
+      "ground_truth": "D",
+      "with_question": {
+        "prediction": "C",
+        "raw_output": "C.",
+        "correct": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+[
+    {
+        "question": "When you have finished with that book, don't forget to put it back on my desk, _________?",
+        "choices": [
+            "do you",
+            "don't you",
+            "will you",
+            "won't you"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Joan is in the dorm, putting the final ________ to her speech.",
+        "choices": [
+            "details",
+            "remarks",
+            "comments",
+            "touches"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "The tuition fees are ________ to students coming from low-income families.",
+        "choices": [
+            "approachable",
+            "payable",
+            "reachable",
+            "affordable"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "In spite of the treatment, the pain in his leg grew in _________.",
+        "choices": [
+            "gravity",
+            "extent",
+            "intensity",
+            "amount"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "All the following sentences definitely indicate future time EXCEPT",
+        "choices": [
+            "Mother is to have tea with Aunt Betty at four.",
+            "The school pupils will be home by now.",
+            "The President is coming to the UN next week.",
+            "He is going to email me the necessary information."
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "James has just arrived, but I didn’t know he ________ until yesterday.",
+        "choices": [
+            "will come",
+            "was coming",
+            "had been coming",
+            "came"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Being color-blind, Sally can’t make a ______ between red and green.",
+        "choices": [
+            "difference",
+            "distinction",
+            "comparison",
+            "division"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "John is _______ hardworking than his sister, but he failed in the exam.",
+        "choices": [
+            "no less",
+            "no more",
+            "not less",
+            "no so"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "He will have to __________ his indecent behaviour one day.",
+        "choices": [
+            "answer to",
+            "answer for",
+            "answer back",
+            "answer about"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Nobody heard him sing, ______?",
+        "choices": [
+            "did they",
+            "did he",
+            "didn’t they",
+            "did one"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "He listened hard but still couldn’t _________ what they were talking about.",
+        "choices": [
+            "make over",
+            "make up",
+            "make upon",
+            "make out"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "In the sentence “The manager interviewed Jim himself in the morning”, the italicized word is used to modify",
+        "choices": [
+            "the object.",
+            "the verb.",
+            "the subject.",
+            "the prepositional phrase."
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "They’ve lifted a two-year-long economic ________ on the country.",
+        "choices": [
+            "enclosure",
+            "restriction",
+            "blockade",
+            "prohibition"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Which of the following is a compound word?",
+        "choices": [
+            "Nonsmoker.",
+            "Meanness.",
+            "Deadline.",
+            "Misfit."
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Because fuel supplies are finite and many people are wasteful, we will have to install ________ solar heating device in our home.",
+        "choices": [
+            "some type of",
+            "some types of a",
+            "some type of a",
+            "some types of"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "________, he always tries his best to complete it on time.",
+        "choices": [
+            "However the task is hard",
+            "However hard the task is",
+            "Though hard the task is",
+            "Though hard is the task"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "She ________ fifty or so when I first met her at the conference.",
+        "choices": [
+            "must be",
+            "had been",
+            "could be",
+            "must have been"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "During the famine, many people were ______ to going without food for days.",
+        "choices": [
+            "sunk",
+            "reduced",
+            "forced",
+            "declined"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "________ conscious of my moral obligations as a citizen.",
+        "choices": [
+            "I was and always will be",
+            "I have to be and always will be",
+            "I had been and always will be",
+            "I have been and always will be"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Which of the following sentences expresses WILLINGNESS?",
+        "choices": [
+            "By now she will be eating dinner.",
+            "I shall never do that again.",
+            "My brother will help you with the luggage.",
+            "You shall get a promotion."
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "We had a good time there, and the food was plentiful and __________.",
+        "choices": [
+            "conducive",
+            "wholesome",
+            "helpful",
+            "appreciative"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "The guest team was beaten by the host team 2 _____ 4 in last year’s CFA Cup Final.",
+        "choices": [
+            "over",
+            "in",
+            "to",
+            "against"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Barry had an advantage over his mother ______ he could speak French.",
+        "choices": [
+            "since that",
+            "in that",
+            "at that",
+            "so that"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Obviously, the Chairman's remarks at the conference were ______ and not planned.",
+        "choices": [
+            "substantial",
+            "spontaneous",
+            "simultaneous",
+            "synthetic"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Xinchun returned from abroad a different man. The italicized part functions as a(n) ______ in the sentence.",
+        "choices": [
+            "appositive",
+            "object",
+            "adverbial",
+            "complement"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "________ if I had arrived yesterday without letting you know beforehand?",
+        "choices": [
+            "Would you be surprised",
+            "Were you surprised",
+            "Had you been surprised",
+            "Would you have been surprised"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "If you have really been studying English for so long, it’s about time you ______ able to write letters in English.",
+        "choices": [
+            "should be",
+            "were",
+            "must be",
+            "are"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "The tenant left nothing behind except some ___________ of paper, cloth, etc.",
+        "choices": [
+            "sheets",
+            "scraps",
+            "pages",
+            "slices"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "It is not ________ much the language as the background that makes the book difficult to understand.",
+        "choices": [
+            "that",
+            "as",
+            "so",
+            "very"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Teddy came to my _________ with a cheque of $200 to pay my room rate, after I phoned him that my wallet had been stolen.",
+        "choices": [
+            "attendance",
+            "assistance",
+            "rescue",
+            "safety"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Everyone is surprised that she has fallen out with her boy friend. The underlined part means ________.",
+        "choices": [
+            "left",
+            "quarreled",
+            "attacked",
+            "defeated"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "His __________ brain has worked away on the idea of a universal cure.",
+        "choices": [
+            "rich",
+            "quick",
+            "productive",
+            "fertile"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "The research requires more money than ________.",
+        "choices": [
+            "have been put in",
+            "has been put in",
+            "being put in",
+            "to be put in"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Aren’t you tired? I __________ you had done enough for today.",
+        "choices": [
+            "should have thought",
+            "must have thought",
+            "might have thought",
+            "could have thought"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "When one has good health, ______ should feel fortunate.",
+        "choices": [
+            "you",
+            "they",
+            "he",
+            "we"
+        ],
+        "answer_letter": "D",
+        "dataset": "mydata"
+    },
+    {
+        "question": "To mark its one hundredth anniversary, the university held a series of activities including conferences, film shows, etc. The underlined part means _______.",
+        "choices": [
+            "celebrate",
+            "signify",
+            "symbolize",
+            "suggest"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Have you ever received ______ of what has happened to her?",
+        "choices": [
+            "the word",
+            "words",
+            "word",
+            "the words"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Which of the following sentences is INCORRECT?",
+        "choices": [
+            "Twenty miles seems like a long walk to him.",
+            "No one except his supporters agree with him.",
+            "Neither Julia nor I were going to the party.",
+            "Few students in my class are really lazy."
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Which of the italicized parts functions as an object?",
+        "choices": [
+            "He doesn’t like the idea of my speaking at the meeting.",
+            "It is no use your pretending not to know the matter.",
+            "My parents strongly object to my going out alone at night.",
+            "Her falling into the river was the climax of the whole trip."
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Sally contributed a lot to the project, but she never once accepted all the ______ for herself.",
+        "choices": [
+            "credit",
+            "attention",
+            "focus",
+            "award"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "How can I concentrate if you ______ continually ______ me with silly questions?",
+        "choices": [
+            "have… interrupted",
+            "had…interrupted",
+            "are…interrupting",
+            "were…interrupting"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "I enjoyed myself so much _________ I visited my friends in Paris last year.",
+        "choices": [
+            "when",
+            "which",
+            "that",
+            "where"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "There ought to be less anxiety over the perceived risk of mountain climbing than _______ in the public mind today.",
+        "choices": [
+            "exists",
+            "exist",
+            "existing",
+            "to exist"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Language belongs to each member of the society, to the cleaner _____ to the professor.",
+        "choices": [
+            "as far as",
+            "the same as",
+            "as much as",
+            "as long as"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "You must insist that students give a truthful answer ______ with the reality of their world.",
+        "choices": [
+            "relevant",
+            "simultaneous",
+            "consistent",
+            "practical"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "My boss ordered that the legal documents ______ to him before lunch.",
+        "choices": [
+            "be sent",
+            "were sent",
+            "were to be sent",
+            "must be sent"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "His fertile mind keeps turning out new ideas. The underlined part means _______.",
+        "choices": [
+            "abundant",
+            "unbelievable",
+            "productive",
+            "generative"
+        ],
+        "answer_letter": "C",
+        "dataset": "mydata"
+    },
+    {
+        "question": "Teachers in this school were encouraged to use drama as a(n) _________ of learning.",
+        "choices": [
+            "design",
+            "instrument",
+            "agency",
+            "tool"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    },
+    {
+        "question": "There are only ten apples left in the baskets, __________ the spoilt ones.",
+        "choices": [
+            "not counting",
+            "not to count",
+            "don’t count",
+            "having not counted"
+        ],
+        "answer_letter": "A",
+        "dataset": "mydata"
+    },
+    {
+        "question": "They stood chatting together as easily and naturally as ________.",
+        "choices": [
+            "it could be",
+            "could be",
+            "it was",
+            "was"
+        ],
+        "answer_letter": "B",
+        "dataset": "mydata"
+    }
+]
